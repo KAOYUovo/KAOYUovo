@@ -1,0 +1,104 @@
+name: Update open source contributions
+
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/contributions.yml]
+
+permissions:
+  contents: write
+  pull-requests: read
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Refresh the profile table
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: python
+        run: |
+          import base64
+          import json
+          import os
+          import re
+          import subprocess
+          from urllib.parse import urlencode
+
+          def api(*args):
+              return json.loads(subprocess.check_output(["gh", "api", *args]))
+
+          query = """
+          query($login: String!, $endCursor: String) {
+            user(login: $login) {
+              pullRequests(states: [MERGED], first: 100, after: $endCursor) {
+                nodes { number title mergedAt repository { nameWithOwner visibility } }
+                pageInfo { hasNextPage endCursor }
+              }
+            }
+          }
+          """
+          owner = os.environ["GITHUB_REPOSITORY_OWNER"]
+          pages = api("graphql", "--paginate", "--slurp", "-f", "query=" + query, "-f", "login=" + owner)
+          merged = []
+          for page in pages:
+              for pr in page["data"]["user"]["pullRequests"]["nodes"]:
+                  repo = pr["repository"]
+                  if repo["visibility"] == "PUBLIC" and repo["nameWithOwner"].split("/")[0].lower() != owner.lower():
+                      merged.append(pr)
+          if not merged:
+              raise SystemExit("Empty contribution history. Leaving README unchanged.")
+
+          topics = [
+              (r"parallel tool results?", "Parallel tool recall"),
+              (r"agent transfers?|handoffs?", "Agent handoffs"),
+              (r"event stream|OnEvent|chainagent|parallelagent|agent identity", "Runtime reliability"),
+              (r"ollama", "Ollama integration"),
+              (r"checkpoint.*branch", "Checkpoint branching"),
+              (r"benchmark", "Benchmarking"),
+              (r"\bevaluations?\b|\bevals?\b", "Agent evaluation"),
+              (r"smoke tests?|examplesmoke", "Smoke testing"),
+              (r"session_load|session_search|pgvector|hybrid search", "Session retrieval"),
+              (r"^docs?\b|documentation", "Documentation"),
+          ]
+
+          def topic(title):
+              for pattern, label in topics:
+                  if re.search(pattern, title, re.I):
+                      return label
+              scope = re.match(r"^\w+\(([^)]+)\)!?:", title)
+              text = scope[1] if scope else title.split(":", 1)[-1]
+              # Keep unfamiliar subjects as plain text inside a Markdown cell.
+              text = " ".join(re.sub(r"[^\w +#/-]", " ", text).split())
+              return text[:1].upper() + text[1:48] + ("…" if len(text) > 48 else "")
+
+          projects = {}
+          for pr in sorted(merged, key=lambda p: p["mergedAt"], reverse=True):
+              projects.setdefault(pr["repository"]["nameWithOwner"], []).append(pr)
+
+          rows = []
+          for repo, prs in projects.items():
+              name = repo.split("/")[1].replace("trpc-agent-go", "tRPC-Agent-Go")
+              params = urlencode({"query": f"repo:{repo} is:pr is:merged author:{owner}",
+                                  "label": name, "color": "8957e5", "style": "flat"})
+              badge = f"[![{name}](https://img.shields.io/github/issues-search?{params})](https://github.com/{repo})"
+              recent = prs[:6]
+              areas = list(dict.fromkeys(topic(p["title"]) for p in recent))
+              links = [f"[#{p['number']}](https://github.com/{repo}/pull/{p['number']})" for p in recent]
+              rows.append(f"| {badge} | {' · '.join(areas[:4])} | {' · '.join(links)} |")
+
+          path = "repos/" + os.environ["GITHUB_REPOSITORY"] + "/contents/README.md"
+          file = api(path)
+          old = base64.b64decode(file["content"]).decode()
+          header = "| Project | Key Contributions | Selected PRs |\n| :--- | :--- | :--- |\n"
+          start = old.index(header) + len(header)
+          end = old.index("\n\n", start)
+          new = old[:start] + "\n".join(rows) + old[end:]
+          print(f"{len(merged)} merged PRs across {len(projects)} projects")
+          if new != old:
+              api(path, "-X", "PUT", "-f", "sha=" + file["sha"],
+                  "-f", "message=Update open source contributions",
+                  "-f", "content=" + base64.b64encode(new.encode()).decode())
