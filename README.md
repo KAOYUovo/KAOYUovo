@@ -10,22 +10,30 @@
 
 ### 🌱 Work Experience
 
-<p><sup><img src="https://avatars.githubusercontent.com/u/18461506?v=4" width="20" height="20" align="middle" alt="" /></sup> <strong>Tencent</strong> · <code>AI Engineer</code> &nbsp; <sub>Nov 2026 – Present</sub></p>
-
-- **Long-Running Agent Harness** — Nested scheduling and execution loops, verifier-guided retries, checkpoint recovery.
-- **Agent Evals** — Deterministic contract tests, live-model benchmarks, trajectory analysis.
-
-<p><sup><img src="https://avatars.githubusercontent.com/u/13245940?v=4" width="20" height="20" align="middle" alt="" /></sup> <strong>Baidu</strong> · <code>Backend Engineer</code> &nbsp; <sub>Jul 2025 – Nov 2026</sub></p>
-
-**Agent Systems**
-
-- **Multi-Agent Orchestration** — Intent routing, task decomposition, multimodal ad generation.
-- **Context Engineering** — Token budgets, tool result offloading, KV cache reuse.
-
-**High-Concurrency Backend**
-
-- **Reward Distribution** — Traffic smoothing, Redis inventory sharding, asynchronous payouts.
-- **Real-Time Leaderboards** — Sharded writes, eventual consistency, graceful degradation.
+<table width="100%">
+<tr>
+<td width="39%" valign="top">
+<p><sup><img src="https://avatars.githubusercontent.com/u/18461506?v=4" width="20" height="20" align="middle" alt="" /></sup> <strong>Tencent</strong> · <code>AI Engineer</code> &nbsp; <sub>Nov&nbsp;2026&nbsp;–&nbsp;Present</sub></p>
+<ul>
+<li><strong>Long-Running Agent Harness</strong> — Nested scheduling and execution loops, verifier-guided retries, checkpoint recovery.</li>
+<li><strong>Agent Evals</strong> — Deterministic contract tests, live-model benchmarks, trajectory analysis.</li>
+</ul>
+</td>
+<td width="61%" valign="top">
+<p><sup><img src="https://avatars.githubusercontent.com/u/13245940?v=4" width="20" height="20" align="middle" alt="" /></sup> <strong>Baidu</strong> · <code>Backend Engineer</code> &nbsp; <sub>Jul&nbsp;2025&nbsp;–&nbsp;Nov&nbsp;2026</sub></p>
+<p><strong>Agent Systems</strong></p>
+<ul>
+<li><strong>Multi-Agent Orchestration</strong> — Intent routing, task decomposition, multimodal ad generation.</li>
+<li><strong>Context Engineering</strong> — Token budgets, tool result offloading, KV cache reuse.</li>
+</ul>
+<p><strong>High-Concurrency Backend</strong></p>
+<ul>
+<li><strong>Reward Distribution</strong> — Traffic smoothing, Redis inventory sharding, asynchronous payouts.</li>
+<li><strong>Real-Time Leaderboards</strong> — Sharded writes, eventual consistency, graceful degradation.</li>
+</ul>
+</td>
+</tr>
+</table>
 
 ### 🔬 Technical Interests
 
