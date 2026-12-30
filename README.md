@@ -10,68 +10,29 @@
 
 ### 🌱 Work Experience
 
-<table width="100%">
-<tr>
-<td width="40%" valign="top">
-<p><sup><img src="https://avatars.githubusercontent.com/u/18461506?v=4" width="20" height="20" align="middle" alt="" /></sup> <strong>Tencent</strong> · <code>AI Engineer</code><br/>
-<sub>Nov 2026 – Present</sub></p>
-</td>
-<td width="60%" valign="top">
-<p><sup><img src="https://avatars.githubusercontent.com/u/13245940?v=4" width="20" height="20" align="middle" alt="" /></sup> <strong>Baidu</strong> · <code>Backend Engineer</code><br/>
-<sub>Jul 2025 – Nov 2026</sub></p>
-</td>
-</tr>
-<tr>
-<td valign="top">
-<strong>Long-Running Agent Harness</strong><br/>
-Nested scheduling and execution loops, verifier-guided retries, checkpoint recovery.
-</td>
-<td valign="top">
-<strong>Agent Systems</strong><br/>
-<em>Multi-Agent Orchestration</em> — Intent routing, task decomposition, multimodal ad generation.<br/>
-<em>Context Engineering</em> — Token budgets, tool result offloading, KV cache reuse.
-</td>
-</tr>
-<tr>
-<td valign="top">
-<strong>Agent Evals</strong><br/>
-Deterministic contract tests, live-model benchmarks, trajectory analysis.
-</td>
-<td valign="top">
-<strong>High-Concurrency Backend</strong><br/>
-<em>Reward Distribution</em> — Traffic smoothing, Redis inventory sharding, asynchronous payouts.<br/>
-<em>Real-Time Leaderboards</em> — Sharded writes, eventual consistency, graceful degradation.
-</td>
-</tr>
-<tr>
-<td colspan="2"><strong>Tech Stack</strong> <code>Go</code> <code>Python</code> <code>LangGraph</code> <code>Redis</code> <code>MySQL</code></td>
-</tr>
-</table>
+<p><sup><img src="https://avatars.githubusercontent.com/u/18461506?v=4" width="20" height="20" align="middle" alt="" /></sup> <strong>Tencent</strong> · <code>AI Engineer</code> &nbsp; <sub>Nov 2026 – Present</sub></p>
+
+- **Long-Running Agent Harness** — Nested scheduling and execution loops, verifier-guided retries, checkpoint recovery.
+- **Agent Evals** — Deterministic contract tests, live-model benchmarks, trajectory analysis.
+
+<p><sup><img src="https://avatars.githubusercontent.com/u/13245940?v=4" width="20" height="20" align="middle" alt="" /></sup> <strong>Baidu</strong> · <code>Backend Engineer</code> &nbsp; <sub>Jul 2025 – Nov 2026</sub></p>
+
+**Agent Systems**
+
+- **Multi-Agent Orchestration** — Intent routing, task decomposition, multimodal ad generation.
+- **Context Engineering** — Token budgets, tool result offloading, KV cache reuse.
+
+**High-Concurrency Backend**
+
+- **Reward Distribution** — Traffic smoothing, Redis inventory sharding, asynchronous payouts.
+- **Real-Time Leaderboards** — Sharded writes, eventual consistency, graceful degradation.
 
 ### 🔬 Technical Interests
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-<strong>Agent Infrastructure</strong><br/>
-Agent runtimes · Tool calling · Multi-agent orchestration
-</td>
-<td width="50%" valign="top">
-<strong>Agent Evaluation</strong><br/>
-Trajectory analysis · Regression testing · <a href="https://github.com/trpc-group/trpc-agent-go-benchmark/pull/24">Benchmark reports</a>
-</td>
-</tr>
-<tr>
-<td valign="top">
-<strong>Context Engineering</strong><br/>
-Token budgets · Session recall · KV caching
-</td>
-<td valign="top">
-<strong>Distributed Systems</strong><br/>
-<a href="https://github.com/KAOYUovo/MIT6.824-lab2">Raft</a> · <a href="https://github.com/KAOYUovo/MIT6.824-lab3">Replicated storage</a> · <a href="https://github.com/KAOYUovo/mprpc">RPC frameworks</a>
-</td>
-</tr>
-</table>
+- **Agent Infrastructure** — Agent runtimes · Tool calling · Multi-agent orchestration
+- **Agent Evaluation** — Trajectory analysis · Regression testing · [Benchmark reports](https://github.com/trpc-group/trpc-agent-go-benchmark/pull/24)
+- **Context Engineering** — Token budgets · Session recall · KV caching
+- **Distributed Systems** — [Raft](https://github.com/KAOYUovo/MIT6.824-lab2) · [Replicated storage](https://github.com/KAOYUovo/MIT6.824-lab3) · [RPC frameworks](https://github.com/KAOYUovo/mprpc)
 
 ### 💻 Open Source Contributions <sup><a href="https://github.com/search?q=is%3Apr%20is%3Amerged%20is%3Apublic%20author%3AKAOYUovo%20-user%3AKAOYUovo&amp;type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Amerged%20is%3Apublic%20author%3AKAOYUovo%20-user%3AKAOYUovo&amp;label=Merged%20PRs&amp;labelColor=8957e5&amp;color=111111&amp;style=flat" height="20" align="middle" alt="Merged PRs" /></a></sup>
 
