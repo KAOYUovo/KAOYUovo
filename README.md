@@ -15,16 +15,22 @@
 <p><sup><img src="https://avatars.githubusercontent.com/u/18461506?v=4" width="20" height="20" align="middle" alt="" /></sup> <strong>Tencent</strong> · <code>AI Engineer</code><br/>
 <sub>Nov 2026 – Present</sub></p>
 <ul>
-<li>Built regression tests for <strong>tRPC-Agent-Go</strong> using both scripted and live models.</li>
-<li>Fixed lost tool results and data races in multi-agent runs.</li>
+<li><strong>Long-Running Agent Harness</strong> — Nested scheduling and execution loops, verifier-guided retries, checkpoint recovery.</li>
+<li><strong>Agent Evals</strong> — Deterministic contract tests, live-model benchmarks, trajectory analysis.</li>
 </ul>
 <p><sup><img src="https://avatars.githubusercontent.com/u/13245940?v=4" width="20" height="20" align="middle" alt="" /></sup> <strong>Baidu</strong> · <code>Backend Engineer</code><br/>
 <sub>Jul 2025 – Nov 2026</sub></p>
+<p><strong>Agent Systems</strong></p>
 <ul>
-<li>Built a multi-agent workflow for ad copy, images and video.</li>
-<li>Cut input tokens per turn by <strong>25–35%</strong> with context budgets and on-demand retrieval.</li>
+<li><strong>Multi-Agent Orchestration</strong> — Intent routing, task decomposition, multimodal ad generation.</li>
+<li><strong>Context Engineering</strong> — Token budgets, tool result offloading, KV cache reuse.</li>
 </ul>
-<p><strong>Tech Stack</strong> <code>Go</code> <code>Python</code> <code>Redis</code> <code>MySQL</code></p>
+<p><strong>High-Concurrency Backend</strong></p>
+<ul>
+<li><strong>Reward Distribution</strong> — Traffic smoothing, Redis inventory sharding, asynchronous payouts.</li>
+<li><strong>Real-Time Leaderboards</strong> — Sharded writes, eventual consistency, graceful degradation.</li>
+</ul>
+<p><strong>Tech Stack</strong> <code>Go</code> <code>Python</code> <code>LangGraph</code> <code>Redis</code> <code>MySQL</code></p>
 </td>
 <td width="45%" valign="top">
 <h3>🔬 Technical Interests</h3>
