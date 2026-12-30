@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="225" height="26" viewBox="0 0 225 26" role="img" aria-label="Hi there, I'm KAOYU">
+  <style>
+    .hello { font: 700 17px Menlo, Consolas, monospace; fill: #0078d7 }
+    .hand { font-size: 18px; transform-origin: 17px 21px }
+    @media (prefers-color-scheme: dark) { .hello { fill: #58a6ff } }
+    @media (prefers-reduced-motion: no-preference) {
+      .hand { animation: wave 1.5s ease-in-out 2 }
+      .hello { animation: type 1.45s steps(19) both }
+      @keyframes wave {
+        0%, 60%, 100% { transform: rotate(0deg) }
+        12%, 36% { transform: rotate(18deg) }
+        24%, 48% { transform: rotate(-10deg) }
+      }
+      @keyframes type {
+        from { clip-path: inset(0 100% 0 0) }
+        to { clip-path: inset(0) }
+      }
+    }
+  </style>
+  <text class="hand" x="2" y="19">👋</text>
+  <text class="hello" x="28" y="19">Hi there, I'm KAOYU</text>
+</svg>
