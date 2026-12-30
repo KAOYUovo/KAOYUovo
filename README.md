@@ -8,40 +8,67 @@
   </p>
 </div>
 
+### 🌱 Work Experience
+
 <table width="100%">
 <tr>
-<td width="55%" valign="top">
-<h3>🌱 Work Experience</h3>
+<td width="40%" valign="top">
 <p><sup><img src="https://avatars.githubusercontent.com/u/18461506?v=4" width="20" height="20" align="middle" alt="" /></sup> <strong>Tencent</strong> · <code>AI Engineer</code><br/>
 <sub>Nov 2026 – Present</sub></p>
-<ul>
-<li><strong>Long-Running Agent Harness</strong> — Nested scheduling and execution loops, verifier-guided retries, checkpoint recovery.</li>
-<li><strong>Agent Evals</strong> — Deterministic contract tests, live-model benchmarks, trajectory analysis.</li>
-</ul>
+</td>
+<td width="60%" valign="top">
 <p><sup><img src="https://avatars.githubusercontent.com/u/13245940?v=4" width="20" height="20" align="middle" alt="" /></sup> <strong>Baidu</strong> · <code>Backend Engineer</code><br/>
 <sub>Jul 2025 – Nov 2026</sub></p>
-<p><strong>Agent Systems</strong></p>
-<ul>
-<li><strong>Multi-Agent Orchestration</strong> — Intent routing, task decomposition, multimodal ad generation.</li>
-<li><strong>Context Engineering</strong> — Token budgets, tool result offloading, KV cache reuse.</li>
-</ul>
-<p><strong>High-Concurrency Backend</strong></p>
-<ul>
-<li><strong>Reward Distribution</strong> — Traffic smoothing, Redis inventory sharding, asynchronous payouts.</li>
-<li><strong>Real-Time Leaderboards</strong> — Sharded writes, eventual consistency, graceful degradation.</li>
-</ul>
-<p><strong>Tech Stack</strong> <code>Go</code> <code>Python</code> <code>LangGraph</code> <code>Redis</code> <code>MySQL</code></p>
 </td>
-<td width="45%" valign="top">
-<h3>🔬 Technical Interests</h3>
-<p><strong>Agent Infrastructure</strong><br/>
-Agent runtimes · Tool calling · Multi-agent orchestration</p>
-<p><strong>Agent Evaluation</strong><br/>
-Trajectory analysis · Regression testing · <a href="https://github.com/trpc-group/trpc-agent-go-benchmark/pull/24">Benchmark reports</a></p>
-<p><strong>Context Engineering</strong><br/>
-Token budgets · Session recall · KV caching</p>
-<p><strong>Distributed Systems</strong><br/>
-<a href="https://github.com/KAOYUovo/MIT6.824-lab2">Raft</a> · <a href="https://github.com/KAOYUovo/MIT6.824-lab3">Replicated storage</a> · <a href="https://github.com/KAOYUovo/mprpc">RPC frameworks</a></p>
+</tr>
+<tr>
+<td valign="top">
+<strong>Long-Running Agent Harness</strong><br/>
+Nested scheduling and execution loops, verifier-guided retries, checkpoint recovery.
+</td>
+<td valign="top">
+<strong>Agent Systems</strong><br/>
+<em>Multi-Agent Orchestration</em> — Intent routing, task decomposition, multimodal ad generation.<br/>
+<em>Context Engineering</em> — Token budgets, tool result offloading, KV cache reuse.
+</td>
+</tr>
+<tr>
+<td valign="top">
+<strong>Agent Evals</strong><br/>
+Deterministic contract tests, live-model benchmarks, trajectory analysis.
+</td>
+<td valign="top">
+<strong>High-Concurrency Backend</strong><br/>
+<em>Reward Distribution</em> — Traffic smoothing, Redis inventory sharding, asynchronous payouts.<br/>
+<em>Real-Time Leaderboards</em> — Sharded writes, eventual consistency, graceful degradation.
+</td>
+</tr>
+<tr>
+<td colspan="2"><strong>Tech Stack</strong> <code>Go</code> <code>Python</code> <code>LangGraph</code> <code>Redis</code> <code>MySQL</code></td>
+</tr>
+</table>
+
+### 🔬 Technical Interests
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<strong>Agent Infrastructure</strong><br/>
+Agent runtimes · Tool calling · Multi-agent orchestration
+</td>
+<td width="50%" valign="top">
+<strong>Agent Evaluation</strong><br/>
+Trajectory analysis · Regression testing · <a href="https://github.com/trpc-group/trpc-agent-go-benchmark/pull/24">Benchmark reports</a>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<strong>Context Engineering</strong><br/>
+Token budgets · Session recall · KV caching
+</td>
+<td valign="top">
+<strong>Distributed Systems</strong><br/>
+<a href="https://github.com/KAOYUovo/MIT6.824-lab2">Raft</a> · <a href="https://github.com/KAOYUovo/MIT6.824-lab3">Replicated storage</a> · <a href="https://github.com/KAOYUovo/mprpc">RPC frameworks</a>
 </td>
 </tr>
 </table>
