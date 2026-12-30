@@ -12,14 +12,20 @@
 
 <table width="100%">
 <tr>
-<td width="39%" valign="top">
+<td width="50%" valign="top">
 <p><sup><img src="https://avatars.githubusercontent.com/u/18461506?v=4" width="20" height="20" align="middle" alt="" /></sup> <strong>Tencent</strong> · <code>AI Engineer</code> &nbsp; <sub>Nov&nbsp;2026&nbsp;–&nbsp;Present</sub></p>
+<p><strong>Long-Running Agent Harness</strong></p>
 <ul>
-<li><strong>Long-Running Agent Harness</strong> — Nested scheduling and execution loops, verifier-guided retries, checkpoint recovery.</li>
-<li><strong>Agent Evals</strong> — Deterministic contract tests, live-model benchmarks, trajectory analysis.</li>
+<li><strong>Task Orchestration</strong> — Nested scheduling and execution loops, verifier-guided retries.</li>
+<li><strong>State Recovery</strong> — Session isolation, task checkpoints, cross-turn context reconstruction.</li>
+</ul>
+<p><strong>Agent Evals</strong></p>
+<ul>
+<li><strong>Evaluation Suites</strong> — Deterministic contract tests, live-model benchmarks.</li>
+<li><strong>Regression Detection</strong> — Agent trajectory analysis, paired statistical comparisons.</li>
 </ul>
 </td>
-<td width="61%" valign="top">
+<td width="50%" valign="top">
 <p><sup><img src="https://avatars.githubusercontent.com/u/13245940?v=4" width="20" height="20" align="middle" alt="" /></sup> <strong>Baidu</strong> · <code>Backend Engineer</code> &nbsp; <sub>Jul&nbsp;2025&nbsp;–&nbsp;Nov&nbsp;2026</sub></p>
 <p><strong>Agent Systems</strong></p>
 <ul>
